@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>เข้าสู่ระบบ — Outlet กองทุนผู้สูงอายุ</title>
+  <meta name="description" content="เข้าสู่ระบบหรือสมัครสมาชิก Outlet กองทุนผู้สูงอายุ สำหรับผู้ซื้อและผู้ขาย">
+  <meta name="theme-color" content="#faf7f2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%237b2b20%22/%3E%3Cpath d=%22M9 13l2-4h10l2 4H9zm1 2h12v8H10z%22 fill=%22%23e8c48a%22/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/IBMPlexSansThai-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/IBMPlexSansThai-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261202u">
+</head>
+<body data-page="login" class="lg-body">
+  <a class="skip" href="#lgForm">ข้ามไปยังแบบฟอร์ม</a>
+
+  <main class="lg">
+    <!-- ============ LEFT: brand panel ============ -->
+    <section class="lg__art" aria-label="ยินดีต้อนรับ">
+      <a class="lg__tab" href="index.html" aria-label="กลับหน้าแรก Outlet กองทุนผู้สูงอายุ">
+        <img src="assets/img/logo.svg" alt="กองทุนผู้สูงอายุ Outlet store" width="217" height="75">
+      </a>
+      <div class="lg__copy">
+        <h1 class="lg__title"><span>OUTLET</span>กองทุน<br>ผู้สูงอายุ</h1>
+        <p class="lg__welcome">ยินดีต้อนรับ<br>ช่องทางจำหน่ายงานทำมือจากผู้สูงอายุทั่วไทย</p>
+      </div>
+      <div class="lg__scene" aria-hidden="true">
+        <div class="lg__arch"><img src="assets/img/hero-2.webp" alt=""></div>
+        <img class="lg__float lg__float--1" src="assets/img/p-i29.webp" alt="">
+        <img class="lg__float lg__float--2" src="assets/img/p-i22.webp" alt="">
+        <img class="lg__float lg__float--3" src="assets/img/p-i35.webp" alt="">
+        <img class="lg__float lg__float--4" src="assets/img/p-i31.webp" alt="">
+      </div>
+    </section>
+
+    <!-- ============ RIGHT: form ============ -->
+    <div class="lg__right">
+      <section class="lg__panel">
+        <form class="lg__card" id="lgForm" novalidate>
+          <img class="lg__emblem" src="assets/img/logo.svg" alt="" width="217" height="75" aria-hidden="true">
+          <div class="lg__role" role="tablist" aria-label="ประเภทบัญชี">
+            <button type="button" role="tab" data-role="buyer" aria-selected="true">ผู้ซื้อ</button>
+            <button type="button" role="tab" data-role="seller" aria-selected="false">ผู้ขาย</button>
+          </div>
+          <h2 class="lg__h" id="lgTitle">เข้าสู่ระบบ</h2>
+          <p class="lg__sub" id="lgSub">กรุณากรอกชื่อผู้ใช้งานและรหัสผ่านเพื่อเข้าสู่ระบบ</p>
+
+          <div id="lgFields"></div>
+
+          <div class="cap" id="cap">
+            <label class="lg__lbl" for="fCap"><span class="lg__lic"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 2.5l7.5 3v5.6c0 4.6-3.2 8.7-7.5 10.4-4.3-1.7-7.5-5.8-7.5-10.4V5.5z" fill="currentColor"/><path d="M8.6 12l2.4 2.4 4.4-4.6" fill="none" stroke="#fff" stroke-width="2"/></svg></span>รหัสยืนยัน (CAPTCHA)</label>
+            <div class="cap__row">
+              <canvas class="cap__img" id="capImg" width="340" height="112" role="img" aria-label="ภาพรหัสยืนยัน 5 ตัวอักษร กดปุ่มลำโพงเพื่อฟังเสียง"></canvas>
+              <button type="button" class="cap__b" id="capNew" aria-label="ขอรหัสใหม่" title="ขอรหัสใหม่"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M20.5 3.5V9H15"/></svg></button>
+              <button type="button" class="cap__b" id="capSay" aria-label="ฟังเสียงรหัส" title="ฟังเสียงรหัส"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5L6 9H2.5v6H6l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
+              <div class="lg__in cap__in"><input id="fCap" name="captcha" maxlength="5" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="กรอก 5 ตัวตามภาพ" aria-describedby="capHint"></div>
+            </div>
+            <p class="cap__hint" id="capHint" aria-live="polite">กรอกตัวอักษร 5 ตัวตามภาพ ตัวพิมพ์เล็ก/ใหญ่ไม่มีผล</p>
+          </div>
+
+          <button class="pill pill--accent pill--block lg__submit" type="submit" id="lgSubmit">เข้าสู่ระบบ</button>
+
+          <div class="lg__or" id="lgOr"><span>หรือเข้าสู่ระบบด้วย</span></div>
+          <div class="lg__social" id="lgSocial">
+            <button type="button" class="lg__sbtn lg__sbtn--thaid" data-social="ThaiD" aria-label="เข้าสู่ระบบด้วย ThaiD">ThaiD</button>
+            <button type="button" class="lg__sbtn" data-social="Google" aria-label="เข้าสู่ระบบด้วย Google"><b>G</b></button>
+            <button type="button" class="lg__sbtn lg__sbtn--line" data-social="LINE" aria-label="เข้าสู่ระบบด้วย LINE">LINE</button>
+          </div>
+          <button class="lg__reg" id="lgSwitch" type="button">
+          <span class="lg__regic" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l3 3v8"/><path d="M6 3v18h7"/><path d="M9 8h6M9 12h6M9 16h3"/><circle cx="18" cy="18" r="3.6"/><path d="M16.4 18l1.1 1.1 2-2.2"/></svg></span>
+          <span class="lg__regtxt"><small id="lgSwitchQ">ท่านยังไม่มีบัญชี?</small><b id="lgSwitchA">สมัครสมาชิก</b></span>
+          <span class="lg__regarw" data-arrow="ne"></span>
+        </button>
+          <p class="lg__staff" id="lgDemo"></p>
+        </form>
+        <section class="lg__card otp" id="otpView" hidden aria-labelledby="otpTitle"></section>
+      </section>
+
+      <a class="lg__strip" href="shop.html?view=shops">
+        <span class="lg__faces" id="lgFaces" aria-hidden="true"></span>
+        <span class="lg__striptxt"><b id="lgStat">ผู้ขายนำร่อง 35 ร้าน จากทั้ง 4 ภาค</b><small>ทุกร้านยืนยันตัวตนผ่านกองทุนผู้สูงอายุ · ดูร้านค้าทั้งหมด</small></span>
+        <span data-arrow="ne"></span>
+      </a>
+    </div>
+  </main>
+
+  <script src="js/data.js?v=20261202u"></script>
+  <script src="js/core.js?v=20261202u"></script>
+  <script src="js/login.js?v=20261202u"></script>
+</body>
+</html>

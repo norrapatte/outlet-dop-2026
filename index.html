@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Outlet กองทุนผู้สูงอายุ — งานทำมือจากผู้สูงอายุทั่วไทย</title>
+  <meta name="description" content="ช่องทางจำหน่ายสินค้าทำมือจากผู้สูงอายุ ลูกหนี้กองทุน และชมรมผู้สูงอายุทั้ง 4 ภาค ผ้าไหม งานจักสาน อาหารแปรรูป และสมุนไพร">
+  <meta name="theme-color" content="#1C0E0B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%237b2b20%22/%3E%3Cpath d=%22M9 13l2-4h10l2 4H9zm1 2h12v8H10z%22 fill=%22%23e8c48a%22/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/IBMPlexSansThai-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/IBMPlexSansThai-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Sarabun-Medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261202u">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="nav"></header>
+
+  <main id="main">
+
+    <!-- 1 ============ HERO ============ -->
+    <section class="hero" id="top" aria-roledescription="carousel" aria-label="สินค้าแนะนำ">
+      <div class="hero__pattern" aria-hidden="true"></div>
+      <div class="hero__media" id="heroMedia" aria-hidden="true"></div>
+      <div class="hero__in">
+        <div class="hero__copy" id="heroCopy" aria-live="polite">
+          <p class="hero__loc"><svg viewBox="0 0 20 26" width="20" height="26" aria-hidden="true"><path d="M10 0C4.5 0 0 4.4 0 9.9c0 7.3 9 15.4 9.4 15.8.3.3.9.3 1.2 0 .4-.4 9.4-8.5 9.4-15.8C20 4.4 15.5 0 10 0zm0 14.2a4.3 4.3 0 1 1 0-8.6 4.3 4.3 0 0 1 0 8.6z" fill="#fff"/></svg><span id="heroLoc"></span></p>
+          <h1 class="hero__title" id="heroTitle"></h1>
+          <p class="hero__text" id="heroText"></p>
+        </div>
+        <button class="hero__more" id="heroShop">ดูเพิ่มเติม<span data-arrow="ne"></span></button>
+        <div class="hero__dots" id="heroBars" role="tablist" aria-label="เลือกสไลด์"></div>
+      </div>
+    </section>
+
+    <!-- 1 ============ COLLECTION CAROUSEL (ต่อจาก hero) ============ -->
+    <section class="sec sec--center" id="collection">
+      <p class="kicker">คอลเลกชัน</p>
+      <h2 class="h2 reveal">เลือกชมตามหมวด</h2>
+      <div class="tabs" id="colTabs" role="tablist" aria-label="หมวดสินค้า"></div>
+      <div class="car" id="colCar">
+        <div class="car__track" id="colTrack"></div>
+        <button class="arw car__prev" data-car="-1" data-arrow="left" aria-label="ก่อนหน้า"></button>
+        <button class="arw car__next" data-car="1" data-arrow="right" aria-label="ถัดไป"></button>
+        <div class="float-card" id="colCard" aria-live="polite"></div>
+      </div>
+      <a id="colAll" href="shop.html" data-more="ดูเพิ่มเติม: สินค้าในหมวดนี้"></a>
+    </section>
+
+    <!-- 2 ============ REGION SHOP (scroll-driven) ============ -->
+    <section class="rs" id="regionshop" aria-labelledby="rsTitle">
+      <div class="rs__pin">
+        <header class="rs__head">
+          <p class="kicker kicker--gold">ช้อปตามภูมิภาค · ภูมิปัญญาผู้สูงอายุ 4 ภาค</p>
+          <h2 class="h2 h2--light" id="rsTitle">สี่ภาค สี่รสมือ</h2>
+        </header>
+        <div class="rs__main">
+          <div class="rs__intro">
+            <p class="rs__big">ของดีไม่ได้<br>ทำเสร็จในวันเดียว<span>นั่นคือคุณค่าของมัน</span></p>
+            <p class="rs__p">ของดีจากฝีมือผู้สูงอายุทั่วไทย ทั้งผ้าทอ งานจักสาน อาหารแปรรูป และสมุนไพร เลือกชมตามภูมิภาคได้แล้ววันนี้</p>
+            <div class="rs__ctl">
+              <button class="arw" data-rs="-1" data-arrow="left" aria-label="ภาคก่อนหน้า"></button>
+              <button class="arw" data-rs="1" data-arrow="right" aria-label="ภาคถัดไป"></button>
+              <span class="rs__idx" id="rsIdx">01 / 05</span>
+            </div>
+            <div class="rs__prog" aria-hidden="true"><i id="rsBar"></i></div>
+            <a href="shop.html" data-more="ดูเพิ่มเติม: สินค้าทุกภาค"></a>
+          </div>
+          <div class="rs__viewport" id="rsViewport"><div class="rs__track" id="rsTrack"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 ============ ของดีทำมือ (expanding gallery) ============ -->
+    <section class="world" id="promise" aria-labelledby="worldTitle">
+      <header class="world__head">
+        <h2 class="world__t reveal" id="worldTitle">ของดีทำมือ <span class="nobr">จากผู้สูงอายุทั่วไทย</span></h2>
+        <ul class="stats reveal" aria-label="ข้อมูลโดยสรุป">
+          <li><span class="stats__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 9h16v11H4z"/><path d="M3 6h18v3H3zM12 6v14"/><path d="M12 6c-1.5-3-5-3-5-1s3 1 5 1zM12 6c1.5-3 5-3 5-1s-3 1-5 1z"/></svg></span><span><b id="statCount">268</b> ชิ้นงานคัดสรร</span></li>
+          <li><span class="stats__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 6.5l6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></span><span><b>4</b> ภูมิภาค</span></li>
+          <li><span class="stats__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21.5s7-6.8 7-12a7 7 0 0 0-14 0c0 5.2 7 12 7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span><span><b id="statProv">62</b> จังหวัด</span></li>
+          <li><span class="stats__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 6.5h11v10h-11zM13.5 9.5h4.2l3.3 3.4v3.6h-7.5z"/><circle cx="6.5" cy="17.5" r="1.9"/><circle cx="17" cy="17.5" r="1.9"/></svg></span><span>ส่งตรงจากผู้ผลิต</span></li>
+        </ul>
+      </header>
+      <div class="world__row" id="worldRow" role="list"></div>
+    </section>
+
+    <!-- 5 ============ REGIONS (annotated) ============ -->
+    <section class="sec sec--center" id="regions">
+      <h2 class="h1 reveal">สี่ภาค <span class="outline">สี่</span> ภูมิปัญญา</h2>
+      <p class="lead reveal">แต่ละภาคมีวัสดุ ลวดลาย และรสชาติเป็นของตัวเอง แตะที่หมายเลขเพื่อเลือกชมสินค้าจากภาคนั้น</p>
+      <div class="regmap reveal" id="regMap"></div>
+      <div class="legend" id="regLegend"></div>
+      <p class="caption">ภาพจากแค็ตตาล็อกรังสรรค์ภูมิปัญญา สินค้าผู้สูงอายุ · จำนวนสินค้าอัปเดตตามรายการที่วางขาย</p>
+    </section>
+
+    <!-- 6 ============ DEALS ============ -->
+    <section class="sec" id="deals">
+      <div class="split">
+        <h2 class="h1 reveal">ใช้โค้ด <span class="code-inline" data-copy="NEWYEAR50"><i></i>NEWYEAR50</span><br>รับส่วนลดปีใหม่</h2>
+        <p class="muted reveal">ส่วนลดจากร้านค้าสูงสุด 20% ถึง 31 ธ.ค. 2569 และใช้โค้ดร่วมได้อีกหนึ่งโค้ดต่อคำสั่งซื้อ แตะที่โค้ดเพื่อคัดลอก แล้ววางในตะกร้าตอนชำระเงิน</p>
+      </div>
+      <div class="chips" id="codeChips"></div>
+      <div class="dsl reveal" id="dealSlider" aria-roledescription="carousel" aria-label="สินค้าลดราคา"></div>
+    </section>
+
+    <!-- 7 ============ DARK GIFT PANEL ============ -->
+    <section class="dark" id="gift" aria-roledescription="carousel" aria-label="ของขวัญแนะนำ">
+      <div class="dark__bg" aria-hidden="true"></div>
+      <div class="dark__media" id="giftMedia"></div>
+      <div class="dark__in">
+        <div class="dark__copy" id="giftCopy" aria-live="polite"></div>
+        <div class="gdots" id="giftDots" role="tablist" aria-label="เลือกสไลด์ของขวัญ"></div>
+      </div>
+    </section>
+
+    <!-- 8 ============ MAKERS ============ -->
+    <section class="sec" id="makers">
+      <div class="split">
+        <h2 class="h1 reveal">ทุกร้าน<br>ยืนยันตัวตนผ่านกองทุน</h2>
+        <p class="muted reveal">รู้ว่าซื้อจากใคร และสินค้าส่งจากจังหวัดไหน แต่ละร้านคือผู้สูงอายุ กลุ่มอาชีพ หรือศูนย์พัฒนาคุณภาพชีวิตในชุมชน แตะที่ร้านเพื่อดูสินค้าทั้งหมดของร้าน</p>
+      </div>
+      <div class="dsl dsl--makers reveal" id="makerSlider" aria-roledescription="carousel" aria-label="ร้านค้าที่ยืนยันตัวตนแล้ว"></div>
+    </section>
+
+    <!-- 9 ============ DETAIL / MAGNIFIER ============ -->
+    <section class="sec sec--center" id="detail">
+      <h2 class="mega reveal" aria-label="ทอมือ ทุกเส้น">ทอมือ<span>ทุกเส้น</span></h2>
+      <div class="loupe reveal" id="loupe">
+        <img src="assets/img/hero-29.webp" alt="ผ้าไหมทอมือหลายลวดลาย จาก จ.เลย" id="loupeImg">
+        <div class="loupe__lens" id="loupeLens" aria-hidden="true"></div>
+        <button class="loupe__btn" id="loupeBtn" aria-label="ส่องรายละเอียดลายผ้า">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></svg>
+        </button>
+      </div>
+      <p class="caption">เลื่อนเมาส์หรือลากนิ้วบนภาพเพื่อส่องลายผ้า · ผ้าไหม จ.เลย ฿2,000 <button class="link" data-product="29">ดูสินค้า</button></p>
+    </section>
+
+    <!-- 10 ============ SHOP PREVIEW ============ -->
+    <section class="sec" id="shop">
+      <div class="split split--end">
+        <h2 class="h1 reveal">สินค้ายอดนิยม<br><span class="mute2">คัดจากทั่วประเทศ</span></h2>
+        <a id="shopAll" href="shop.html" data-more="ดูเพิ่มเติม: สินค้ายอดนิยม"></a>
+      </div>
+      <div class="chips" id="catChips" role="group" aria-label="กรองตามหมวด"></div>
+      <div class="grid" id="shopGrid"></div>
+      <div class="shop__more"><a href="shop.html" data-more="ดูเพิ่มเติม: สินค้าทั้งหมด"></a></div>
+    </section>
+
+    <!-- 11 ============ FIND (scatter on scroll) ============ -->
+    <section class="sec sec--center find" id="find">
+      <div class="find__stage" id="findStage">
+        <div class="find__scatter" id="findScatter" aria-hidden="true"></div>
+        <h2 class="mega2 reveal">ไม่รู้ชื่อ<br>ก็หาเจอ</h2>
+        <button class="voice" data-open="search" aria-label="เปิดการค้นหา">
+          <span class="voice__dot"></span>
+          <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span>“อยากได้ของขวัญให้คุณแม่”</span>
+        </button>
+        <div class="chips chips--center" id="findChips"></div>
+        <p class="lead">พิมพ์สิ่งที่นึกออก ชื่อวัสดุ จังหวัด หรือโอกาสที่จะใช้ ระบบจะแนะนำสินค้าที่ใกล้เคียง</p>
+      </div>
+    </section>
+
+    <!-- 12 ============ OCCASIONS ============ -->
+    <section class="sec" id="occasions">
+      <div class="split split--end">
+        <h2 class="h2 reveal">เลือกตามโอกาส</h2>
+        <a href="shop.html" data-more="ดูเพิ่มเติม: สินค้าทุกชิ้นงาน"></a>
+      </div>
+      <div class="mosaic" id="mosaic"></div>
+    </section>
+
+    <!-- 16 ============ FAQ ============ -->
+    <section class="sec sec--center" id="faq">
+      <h2 class="h1 reveal">คำถามที่พบบ่อย</h2>
+      <div class="faq" id="faqList"></div>
+    </section>
+  </main>
+
+  <footer class="foot" id="siteFooter"></footer>
+
+  <script src="js/data.js?v=20261202u"></script>
+  <script src="js/core.js?v=20261202u"></script>
+  <script src="js/engage.js?v=20261202u"></script>
+  <script src="js/home.js?v=20261202u"></script>
+</body>
+</html>

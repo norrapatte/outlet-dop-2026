@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>คำสั่งซื้อของฉัน — Outlet กองทุนผู้สูงอายุ</title>
+  <meta name="description" content="ติดตามสถานะคำสั่งซื้อ การจัดส่ง และใบเสร็จของคุณ">
+  <meta name="theme-color" content="#faf7f2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2216%22 fill=%22%237b2b20%22/%3E%3Cpath d=%22M9 13l2-4h10l2 4H9zm1 2h12v8H10z%22 fill=%22%23e8c48a%22/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/IBMPlexSansThai-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/IBMPlexSansThai-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20261202u">
+</head>
+<body data-page="orders">
+  <a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+  <header class="nav solid" id="nav"></header>
+
+  <main id="main" class="sp sp--banner">
+    <section class="pb pb--short" aria-labelledby="pbTitle">
+      <div class="pb__pattern" aria-hidden="true"></div>
+      <div class="pb__media" aria-hidden="true"><img src="assets/img/banner/orders.webp" alt=""></div>
+      <div class="pb__in">
+        <div class="pb__copy">
+          <nav class="crumb crumb--light" aria-label="เส้นทาง" id="pbCrumb"><a href="index.html">หน้าแรก</a><span>/</span><a href="orders.html">คำสั่งซื้อของฉัน</a></nav>
+          <h1 class="pb__title" id="pbTitle">คำสั่งซื้อของฉัน</h1>
+          <p class="pb__sub" id="pbSub">ติดตามสถานะการจัดส่ง ดูใบเสร็จ และสั่งซื้ออีกครั้งได้ในที่เดียว</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="od" id="ordersRoot" aria-live="polite"></section>
+  </main>
+
+  <footer class="foot" id="siteFooter"></footer>
+
+  <script src="js/data.js?v=20261202u"></script>
+  <script src="js/core.js?v=20261202u"></script>
+  <script src="js/engage.js?v=20261202u"></script>
+  <script src="js/orders.js?v=20261202u"></script>
+</body>
+</html>
